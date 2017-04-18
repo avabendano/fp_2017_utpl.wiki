@@ -9,6 +9,7 @@ Inicio
 
 << “Ingrese nota 2”
 >> nota _2 
+
     Promedio=( nota_1 + nota_2 )/2
 <<  “ El promedio es ”, promedio
 
